@@ -1,5 +1,5 @@
 // Registers the slash commands with Discord. Run after changing
-// src/commands.ts: `npm run register`.
+// scripts/commands.ts: `npm run register`.
 //
 // Needs DISCORD_BOT_TOKEN in the environment and the guild (server) id as
 // DISCORD_GUILD_ID. Guild commands show up immediately; global ones can take
